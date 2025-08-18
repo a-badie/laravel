@@ -16,8 +16,5 @@ Route::post('posts', [PostController::class,'store'])->name('posts.store');
 Route::put('posts/{post}', [PostController::class,'update'])->name('posts.update');
 Route::delete('posts/{post}',[PostController::class,'destroy'])->name('posts.destroy');
 */
-Route::get('registerShow',[RegisterController::class,'registerShow'])->name('register.show');
-Route::post('registerCheck',[RegisterController::class,'registerCheck'])->name('register.check');
-Route::get('register/{id}/edit', [RegisterController::class,'edit'])->name('register.edit');
-Route::put('register/{id}', [RegisterController::class,'update'])->name('register.update');
-Route::delete('register/{id}',[RegisterController::class,'destroy'])->name('register.destroy');
+
+
